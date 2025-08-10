@@ -10,4 +10,4 @@ This folder contains a ready-to-deploy static website using Tailwind via CDN.
 ## Customize
 - Edit `index.html` to change text and images.
 - Replace the Pay buttons with your live Stripe/Square/PayPal links.
-- Swap the logo at `assets/logo.jpeg`.
+- Swap the logo at `assets/logo.jpeg`. 
